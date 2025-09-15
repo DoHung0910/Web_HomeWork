@@ -1,0 +1,70 @@
+/* Cyberpunk Table Style - Yellow & White Theme with Clear Background Image */
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'Orbitron', sans-serif;
+  background: url('https://static.vecteezy.com/system/resources/previews/025/449/473/non_2x/digital-retro-cyber-surface-landscape-of-the-80s-free-vector.jpg'); /* Replace with your image */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 12, 41, 0.4); /* light overlay for readability */
+  z-index: -1;
+}
+
+h2 {
+  text-align: center;
+  color: #ffdd00;
+  text-shadow: 0 0 5px #ffdd00, 0 0 15px #ffdd00;
+  margin-bottom: 30px;
+}
+
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  box-shadow: 0 0 15px #ffdd00;
+  border-radius: 10px;
+  overflow: hidden;
+  backdrop-filter: blur(5px); /* blurry glass effect */
+  background: rgba(0, 0, 0, 0.4); /* semi-transparent background */
+}
+
+th, td {
+  padding: 15px;
+  text-align: center;
+  border: 1px solid rgba(255, 221, 0, 0.3);
+  transition: background 0.3s;
+}
+
+th {
+  background: rgba(255, 221, 0, 0.2);
+  color: #fff;
+  text-shadow: 0 0 5px #ffdd00;
+  font-size: 16px;
+}
+
+td {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  font-weight: bold;
+}
+
+tr:hover td {
+  background-color: rgba(255, 221, 0, 0.2);
+  color: #fff;
+  box-shadow: 0 0 10px #ffdd00 inset;
+}
+
+
+  

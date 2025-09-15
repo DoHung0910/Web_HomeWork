@@ -1,0 +1,123 @@
+/* Reset và font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Orbitron', sans-serif;
+    background: url('https://wallpapercave.com/wp/wp5804322.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+  }
+  
+  /* Glassmorphism Container */
+  .container {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid rgba(255, 0, 76, 0.5);
+    box-shadow: 0 0 25px #ff004c, 0 0 40px #8000ff;
+    max-width: 900px;
+    width: 100%;
+    backdrop-filter: blur(12px);
+    animation: fadeIn 1.5s ease;
+  }
+  
+  /* Neon Text Headers */
+  h1, h2 {
+    text-align: center;
+    color: #ff004c;
+    text-shadow: 0 0 10px #ff004c, 0 0 30px #ff004c;
+    margin-bottom: 25px;
+  }
+  
+  /* Link box style */
+  .link-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+  
+  .link-box a {
+    color: #ff004c;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid #ff004c;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 0 0 10px #ff004c;
+    transition: 0.3s ease;
+  }
+  
+  .link-box a:hover {
+    background-color: #ff004c;
+    color: black;
+    text-shadow: none;
+  }
+  
+  /* Faculty links */
+  .faculty-links ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 0;
+  }
+  
+  .faculty-links li a {
+    display: block;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid #ff004c;
+    border-radius: 8px;
+    color: #ff004c;
+    box-shadow: 0 0 10px #ff004c;
+    text-decoration: none;
+    transition: 0.3s ease;
+  }
+  
+  .faculty-links li a:hover {
+    background-color: #ff004c;
+    color: black;
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: #ffccff;
+  }
+  
+  .footer a {
+    color: #cc66ff;
+    text-decoration: none;
+  }
+  
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  
+  
+  

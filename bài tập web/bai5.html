@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thông tin ứng viên - Cyberpunk Style</title>
+  <link rel="stylesheet" href="bai5.css">
+</head>
+<body>
+  <div class="container">
+    <h2>THÔNG TIN ỨNG VIÊN</h2>
+    <form>
+      <label for="hoten">Họ tên</label>
+      <input type="text" id="hoten" name="hoten">
+
+      <label for="namsinh">Năm sinh</label>
+      <select id="namsinh" name="namsinh">
+        <option>1990</option>
+        <option>1991</option>
+        <option>1992</option>
+        <option>1993</option>
+      </select>
+
+      <label>Giới tính</label>
+      <div class="radio-group">
+        <label><input type="radio" name="gioitinh" value="Nam"> Nam</label>
+        <label><input type="radio" name="gioitinh" value="Nữ"> Nữ</label>
+      </div>
+
+      <label for="luong">Mức lương đề nghị</label>
+      <input type="text" id="luong" name="luong">
+
+      <label>Hình thức làm việc</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" name="hinhthuc" value="toanthoigian"> Toàn thời gian</label>
+        <label><input type="checkbox" name="hinhthuc" value="banthoigian"> Bán thời gian</label>
+      </div>
+
+      <label for="thongtin">Thông tin khác</label>
+      <textarea id="thongtin" name="thongtin"></textarea>
+
+      <div class="buttons">
+        <button type="submit">Gửi</button>
+        <button type="reset">Xóa</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
